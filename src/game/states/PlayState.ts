@@ -47,8 +47,8 @@ export class PlayState implements IGameState<GameContext> {
     this.player.setCenteredAt(this.laneCentersX[this.laneIndex], 360);
 
     // scroll illusion
-    this.bg.update(dt, this.speedDown * 0.35);
-    this.ladders.update(dt, this.speedDown);
+    this.bg.update(dt, -this.speedDown * 0.35);
+    this.ladders.update(dt, -this.speedDown);
 
     // spawn
     if (this.spawner.update(dt)) {
